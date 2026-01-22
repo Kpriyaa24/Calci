@@ -1,0 +1,94 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #000;
+    /* black background */
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+
+  background-image: url('bgEffect.jpeg');  /* Path to image */
+  background-size: cover;                  /* Stretch to fill screen */
+  background-position: center;             /* Keep it centered */
+  background-repeat: no-repeat;            /* Avoid tiling */
+}
+
+
+.calculator {
+    width: 320px;
+    background: #000;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+.display {
+    background: transparent;
+    color: #fff;
+    font-size: 2.5rem;
+    text-align: right;
+    padding: 20px 10px;
+    min-height: 60px;
+    word-wrap: break-word;
+}
+
+.sub-display {
+    font-size: 1rem;
+    color: #9ca3af;
+    text-align: right;
+    min-height: 20px;
+    padding: 0 10px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    width: 65px;
+    height: 65px;
+    border-radius: 40%;
+    font-size: 1.2rem;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Number buttons */
+.btn {
+    background: #1f1f1f;
+    color: #fff;
+}
+
+/* Operator buttons */
+.operator {
+    background: #3b3b5c;
+    color: #fff;
+}
+
+/* Clear button */
+.clear {
+    background: #374151;
+    color: #60a5fa;
+}
+
+/* Equal button */
+.equal {
+    background: #60a5fa;
+    color: #000;
+}
